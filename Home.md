@@ -1,20 +1,22 @@
 # Tuya Local
 
-Tuya Local réunit un serveur vidéo local et une interface de surveillance. Le même serveur fonctionne dans Docker ou avec l’application bureau Tauri v2. L’application bureau peut aussi se connecter à un serveur existant.
+A local camera server and Tauri v2 desktop application. Docker and the desktop app share the same corrected video engine, interface, camera settings and optional object detection.
 
-## Guides
+## Start here
 
-- [Installation Docker](Installation-Docker)
-- [Application bureau : local et distant](Application-bureau)
-- [Lecteur, sentinelle et réglages](Cameras-et-reglages)
-- [IA locale et autonomie](IA-locale)
-- [Réseau et confidentialité](Reseau-et-confidentialite)
-- [Dépannage](Depannage)
-- [Architecture et développement](Developpement)
-- [Contribuer et code de conduite](Contribution)
-- [Licences et crédits](Licences)
-- [Archives du projet d’origine](Archives)
+- [Docker server](Docker)
+- [Desktop app: local and remote servers](Desktop)
+- [Cameras, playback and settings](Cameras-and-settings)
+- [Local AI and battery cameras](Local-AI)
+- [Network and privacy](Network-and-privacy)
+- [Troubleshooting](Troubleshooting)
+- [Architecture and development](Development)
+- [Contributing and code of conduct](Contributing)
+- [Licenses and credits](Licenses)
+- [Historical documentation](Archives)
 
-La vidéo et l’analyse IA restent locales. Le compte Tuya, le réveil, la signalisation et certaines commandes utilisent encore les services Tuya. La compatibilité dépend du modèle et du firmware.
+Video and AI inference stay local. Account login, wake-up, signaling and some commands still depend on Tuya. Compatibility varies by camera model and firmware.
 
-[Code source](https://github.com/timiliris/tuya-local) · [English quick start](English)
+Documentation is maintained in English. The interface supports French, English, Dutch, German and Spanish.
+
+[Source repository](https://github.com/timiliris/tuya-local)

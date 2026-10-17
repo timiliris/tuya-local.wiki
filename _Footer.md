@@ -1,1 +1,1 @@
-[Tuya Local — code source](https://github.com/timiliris/tuya-local) · Documentation sans clés ni images privées.
+[Tuya Local source](https://github.com/timiliris/tuya-local) · Local video and analysis. No private data in the documentation.
